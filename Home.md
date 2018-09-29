@@ -2,7 +2,7 @@
 
 ## 烧录Webduino固件 
 
-#### 0. Windows系统下烧录BPI-BIT
+#### Windows系统下烧录BPI-BIT
 
 1. 双击打开`ESPFlashDownloadTool_v3.6.4.exe`选择`ESP32 DownloadTool`启动
 
@@ -32,6 +32,23 @@
 
 4. 点击`START`开始烧录，待上边的状态指示显示`Finish`后，**按住A键然后按背面的复位键，等待蜂鸣器发出声音，再放开两个按键**
 
-#### 详情可参考下面图例：
+5. 详情可参考下面图例：
 
 ![Step 3](./Image/burning_webduino_firmware_step_3.png)
+
+#### Linux系统下烧录BPI-BIT
+
+待补充
+
+
+
+
+#### Bin目录介绍：
+
+|FileName              |Function                                                    |
+|----------------------|------------------------------------------------------------|
+|bit_default.bin       |BPI-BIT板的标准Webduino固件                                  |
+|bit_stable.bin        |BPI-BIT板的stable版本Webduino固件                            |
+|boot_app0.bin         |Espressif-WROOM-32主核心驱动                                 |
+|partitions.bin        |BPI-BIT的Webduino固件分区表文件                               |
+|bootloader_dio_40m.bin|Espressif-WROOM-32的bootloader(适用于速度为40MHz的DIO烧录模式)|
