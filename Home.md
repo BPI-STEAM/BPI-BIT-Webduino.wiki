@@ -52,13 +52,17 @@
 
 > 建议先运行`AutoErase.exe`工具清除bit板内存，再烧录新固件
 
-1. `AutoErase.exe`双击运行该程序，会自动选择最新接入串口(烧录前可以重新连接bit板与电脑)，脚本会自动清除bit板的内容
-![Auto Flash 1](./Image/autoflash2.png)
+1. `AutoErase.exe`双击运行该脚本，会自动选择最新接入串口(烧录前可以重新连接bit板与电脑)，脚本会自动清除bit板的内存
+清除完成：
+
+![Auto Flash 1](./Image/flash2.png)
 
 2. `AutoFlashWebduinoBin.exe`双击运行该脚本会自动选择最新接入的串口，烧录同目录下面的相对应的固件文件,一共四个文件分别为如下名字：
 `bootloader_dio_40m.bin`,`partitions.bin`,`boot_app0.bin`,`webduino.bin`
 烧录结束脚本会自动重启板子。
-![Auto Flash 1](./Image/autoflash1.png)
+烧录完成：
+
+![Auto Flash 2](./Image/flash1.png)
 
 3. 使用过AutoFlash脚本后，需要按住`按键A`然后按`Rst按键`，然后先放开`Rst按键`等待蜂鸣器`滴答滴答答答答答答`之后再放开`按键A`，然后等待板子启动，会以跑马灯形式在LED面板上亮起`bitxxxx`，之后就可以开始使用bit板了。
 
