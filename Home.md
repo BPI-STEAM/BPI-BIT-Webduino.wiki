@@ -52,7 +52,7 @@
 
 > 建议先运行`AutoErase.exe`工具清除bit板内存，再烧录新固件
 
-1. `AutoErase.exe`双击运行该脚本，会自动选择最新接入串口(烧录前可以重新连接bit板与电脑)，脚本会自动清除bit板的内存
+1. `AutoErase.exe`双击运行该程序，会自动选择最新接入串口(烧录前可以重新连接bit板与电脑)，脚本会自动清除bit板的内容
 ![Auto Flash 1](./Image/autoflash2.png)
 
 2. `AutoFlashWebduinoBin.exe`双击运行该脚本会自动选择最新接入的串口，烧录同目录下面的相对应的固件文件,一共四个文件分别为如下名字：
