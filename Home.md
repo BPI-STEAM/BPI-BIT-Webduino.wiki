@@ -6,8 +6,7 @@
 
 |FileName              |Function                                                    |
 |----------------------|------------------------------------------------------------|
-|bit_default.bin       |BPI-BIT板的标准Webduino固件                                  |
-|bit_stable.bin        |BPI-BIT板的stable版本Webduino固件                            |
+|bit_beta.bin          |BPI-BIT板的0.1.09_0401b版本固件                              |
 |boot_app0.bin         |Espressif-WROOM-32主核心驱动                                 |
 |partitions.bin        |BPI-BIT的Webduino固件分区表文件                              |
 |bootloader_dio_40m.bin|Espressif-WROOM-32的bootloader(适用于速度为40MHz的DIO烧录模式)|
@@ -29,7 +28,7 @@
 | bootloader_dio_40m.bin | 0x1000  |
 | partitions.bin         | 0x8000  |
 | boot_app0.bin          | 0xe000  |
-| bit_default.bin        | 0x10000 |
+| bit_beta.bin           | 0x10000 |
 
 3. 验证烧录相关设置：
 
