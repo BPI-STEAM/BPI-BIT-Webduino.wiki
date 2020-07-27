@@ -6,7 +6,7 @@
 
 |FileName              |Function                                                    |
 |----------------------|------------------------------------------------------------|
-|bit_beta.bin          |BPI-BIT板的0.1.09_0401b版本固件                              |
+|firmware.bin          |BPI-BIT板的0.1.09_0401b版本固件                              |
 |boot_app0.bin         |Espressif-WROOM-32主核心驱动                                 |
 |partitions.bin        |BPI-BIT的Webduino固件分区表文件                              |
 |bootloader_dio_40m.bin|Espressif-WROOM-32的bootloader(适用于速度为40MHz的DIO烧录模式)|
@@ -28,7 +28,7 @@
 | bootloader_dio_40m.bin | 0x1000  |
 | partitions.bin         | 0x8000  |
 | boot_app0.bin          | 0xe000  |
-| bit_beta.bin           | 0x10000 |
+| firmware.bin           | 0x10000 |
 
 3. 验证烧录相关设置：
 
@@ -57,7 +57,7 @@
 ![Auto Flash 1](./Image/flash2.png)
 
 2. `AutoFlashWebduinoBin.exe`双击运行该脚本会自动选择最新接入的串口，烧录同目录下面的相对应的固件文件,一共四个文件分别为如下名字：
-`bootloader_dio_40m.bin`,`partitions.bin`,`boot_app0.bin`,`webduino.bin`
+`bootloader_dio_40m.bin`,`partitions.bin`,`boot_app0.bin`,`firmware.bin`
 烧录结束脚本会自动重启板子。
 烧录完成：
 
